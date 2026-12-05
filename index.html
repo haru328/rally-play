@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RALLY CHALLENGE 3D 遊び場</title>
+<style>
+:root{--bg:#f4f1ea;--card:#fff;--ink:#1d1d1f;--sub:#6b6b70;--line:#e2ddd2;--c:#d9480f;--g:#1971c2}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--card:#202226;--ink:#ececee;--sub:#9a9ba1;--line:#33353b;--c:#ff8a50;--g:#5aa9ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",system-ui,sans-serif;line-height:1.6}
+header{padding:40px 16px 8px;max-width:1080px;margin:0 auto}
+h1{margin:0;font-size:clamp(26px,5vw,40px);letter-spacing:.04em}
+.lead{color:var(--sub);margin:8px 0 0}
+.note{margin:16px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px}
+.note b{white-space:nowrap}
+main{max-width:1080px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:760px){main{grid-template-columns:1fr}}
+section h2{margin:8px 0 4px;font-size:22px}
+section .who{color:var(--sub);font-size:14px;margin:0 0 12px}
+.c h2{color:var(--c)} .g h2{color:var(--g)}
+ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column-reverse;gap:10px}
+a.ver{display:grid;grid-template-columns:64px 1fr;gap:4px 12px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:inherit;text-decoration:none;transition:transform .1s,border-color .1s}
+a.ver:hover{transform:translateY(-1px)}
+.c a.ver:hover{border-color:var(--c)} .g a.ver:hover{border-color:var(--g)}
+.num{grid-row:span 2;font-weight:700;font-size:20px;align-self:center}
+.c .num{color:var(--c)} .g .num{color:var(--g)}
+.name{font-weight:600}
+.name small{color:var(--sub);font-weight:400;margin-left:6px}
+.desc{color:var(--sub);font-size:14px}
+.new{display:inline-block;font-size:11px;padding:0 6px;border-radius:6px;background:var(--ink);color:var(--bg);margin-left:6px;vertical-align:2px}
+footer{max-width:1080px;margin:0 auto;padding:8px 16px 40px;color:var(--sub);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>RALLY CHALLENGE 3D 遊び場</h1>
+<p class="lead">同じ仕様書から、2つの AI が別々に作っているラリーゲームです。最初の版から今の版まで、全部遊べます。</p>
+<div class="note">
+<b>パソコンの Chrome か Edge で開いてね。</b>スマホでは動かせません。<br>
+操作：<b>↑ アクセル</b>　<b>↓ ブレーキ</b>　<b>← → ハンドル</b>　<b>R</b> 道に戻る　<b>T</b> やり直し　<b>Esc</b> 一時停止　（ゲームパッドも使えます）<br>
+一覧へ戻るときは、ブラウザの「戻る」を押してください。
+</div>
+</header>
+<main>
+<section class="c">
+<h2>TYPE C</h2>
+<p class="who">Claude Code が開発。新しい版が上です。</p>
+<ol>
+<li><a class="ver" href="c/v01.html"><span class="num">Ver1</span><span class="name">M1<small>11/21</small></span><span class="desc">最初の版。砂漠のコースを走る・曲がる・滑る基本の形。</span></a></li>
+<li><a class="ver" href="c/v02.html"><span class="num">Ver2</span><span class="name">M1.1<small>11/21</small></span><span class="desc">キーボードでも曲がりやすく。ハンドルの効きを速く、ドリフトしやすく。</span></a></li>
+<li><a class="ver" href="c/v03.html"><span class="num">Ver3</span><span class="name">M1.5<small>11/21</small></span><span class="desc">見た目を一新。車の形、太陽の影、路面、砂煙、タイヤの跡。</span></a></li>
+<li><a class="ver" href="c/v04.html"><span class="num">Ver4</span><span class="name">M1.5 改<small>11/22</small></span><span class="desc">路肩も走れる。加速を強く、深いドリフト。看板やサボテンをなぎ倒せる。</span></a></li>
+<li><a class="ver" href="c/v05.html"><span class="num">Ver5</span><span class="name">M1.5b<small>11/22</small></span><span class="desc">ゲームらしい操作に調整。素早く曲がり、楽に滑らせ、すぐ立て直せる。</span></a></li>
+<li><a class="ver" href="c/v06.html"><span class="num">Ver6</span><span class="name">M1.5c<small>11/22</small></span><span class="desc">ハンドルを切った方向へ車が進むように。砂利でドリフトに入りやすく。</span></a></li>
+<li><a class="ver" href="c/v07.html"><span class="num">Ver7</span><span class="name">M1.5d<small>11/23</small></span><span class="desc">滑りながらでも走る線を選べる。いつまでも滑り続けないように。</span></a></li>
+<li><a class="ver" href="c/v08.html"><span class="num">Ver8</span><span class="name">M1.5e<small>12/5</small></span><span class="desc">曲がる・滑る・アクセルを離したときの減速を、本物のゲーム機で測った値に合わせた。</span></a></li>
+<li><a class="ver" href="c/v09.html"><span class="num">Ver9</span><span class="name">X1a<small>12/5</small></span><span class="desc">新コース「SKY ICE」。雲の上の氷の尾根道。柵はなく、道の外は空。</span></a></li>
+<li><a class="ver" href="c/v10.html"><span class="num">Ver10</span><span class="name">X1b<small>12/5</small></span><span class="desc">SKY ICE で、氷の塔が道にかぶっていたのを直した。</span></a></li>
+<li><a class="ver" href="c/v11.html"><span class="num">Ver11</span><span class="name">X2a<small>12/5</small></span><span class="desc">新コース「NEON SKYWAY」。夜の空中都市の高架道路。</span></a></li>
+<li><a class="ver" href="c/v12.html"><span class="num">Ver12</span><span class="name">X2b<span class="new">最新</span><small>12/5</small></span><span class="desc">砂漠のコースで、坂のたびにカメラが揺れないように。</span></a></li>
+</ol>
+</section>
+<section class="g">
+<h2>TYPE G</h2>
+<p class="who">Codex が開発。新しい版が上です。</p>
+<ol>
+<li><a class="ver" href="g/v01.html"><span class="num">Ver1</span><span class="name">M1</span><span class="desc">最初の版。</span></a></li>
+<li><a class="ver" href="g/v02.html"><span class="num">Ver2</span><span class="name">M1.5</span><span class="desc">見た目を改良。</span></a></li>
+<li><a class="ver" href="g/v03.html"><span class="num">Ver3</span><span class="name">M1.5 改</span><span class="desc">道と走りを見直した。</span></a></li>
+<li><a class="ver" href="g/v04.html"><span class="num">Ver4</span><span class="name">M1.5b<small>11/23</small></span><span class="desc">アクセルを踏んだままハンドルを切ると滑り出す。アクセルを離すとしっかり減速。</span></a></li>
+<li><a class="ver" href="g/v05.html"><span class="num">Ver5</span><span class="name">ドリフト保持の試作<small>11/23</small></span><span class="desc">アクセルを踏み続けて、滑りを長く保つ試し版。</span></a></li>
+<li><a class="ver" href="g/v06.html"><span class="num">Ver6</span><span class="name">FOREST<small>11/23</small></span><span class="desc">森のコースを追加。</span></a></li>
+<li><a class="ver" href="g/v07.html"><span class="num">Ver7</span><span class="name">LONG DRIFT<small>11/23</small></span><span class="desc">森と砂漠を1つのゲームに。長く滑る車。</span></a></li>
+<li><a class="ver" href="g/v08.html"><span class="num">Ver8</span><span class="name">POWER SLIDE<span class="new">最新</span><small>12/3</small></span><span class="desc">石切り場と港のサーキットを追加。滑りと減速を作り込み、車高を下げた。タイトルの「コース変更」で選べます。</span></a></li>
+</ol>
+</section>
+</main>
+<footer>どちらも、外部の部品を使わない HTML ファイル1つで動いています。</footer>
+</body>
+</html>
